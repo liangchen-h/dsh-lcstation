@@ -58,11 +58,11 @@ The plugin is a profile-local DSH plugin: drop it under the profile's `local/` d
 # 1) clone into the profile (adjust the path to your DSH_HOME)
 git clone https://github.com/liangchen-h/dsh-lcstation.git ~/.dsh/profiles/desktop/local/dsh-lcstation
 
-# 2) make sure your profile's cordis config can load it (plugin/cordis.patch.yml holds the insert line)
+# 2) make sure your profile's cordis config can load it (cordis.patch.yml at the repo root holds the insert line)
 # 3) enable dsh-lcstation on the DSH Plugins page, or insert it in the profile's cordis.patch.yml
 ```
 
-The repository keeps two copies: `plugin/` is the committable copy, the directory under the profile is what
+The repository root is the package itself; the directory under the profile is a deployed copy of it,
 actually loads. Sync them with:
 
 ```bash
@@ -131,7 +131,7 @@ Open-sourced on that premise:
 ## Layout
 
 ```
-plugin/
+.
   cordis.patch.yml      # bundle patch: inserts itself into the Loader
   package.json          # dsh.bundle / dsh.client manifest
   lib/

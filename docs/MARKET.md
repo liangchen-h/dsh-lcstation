@@ -51,7 +51,7 @@ DSHM_REGISTRY_URL=https://your-host.example/dsh-lcstation/plugins.json dsh web
 
 想要发新版本时：
 
-1. 改 `plugin/package.json` 的 `version`
+1. 改 `package.json` 的 `version`
 2. `git commit`，取 `git rev-parse HEAD` 的 40 位 SHA
 3. 把新版本条目写进 `market/plugins.json` 的 `versions` 数组（`version` / `publishTimestamp` / `source.commit`）
 4. 提交并推送索引
@@ -65,11 +65,10 @@ DSHM_REGISTRY_URL=https://your-host.example/dsh-lcstation/plugins.json dsh web
 如果要让索引用 `{"type":"npm"}` 代替 git：
 
 ```sh
-cd plugin
 npm publish --access public
 ```
 
-`plugin/package.json` 已带 `files`、`exports`、`dsh.bundle.patch`、`dsh.client`，`npm publish` 出来的包可直接被市场按 `dsh-lcstation@<version>` 安装。之后把索引里的 `source` 改成：
+`package.json` 已带 `files`、`exports`、`dsh.bundle.patch`、`dsh.client`，`npm publish` 出来的包可直接被市场按 `dsh-lcstation@<version>` 安装。之后把索引里的 `source` 改成：
 
 ```json
 { "type": "npm", "registry": "https://registry.npmjs.org" }

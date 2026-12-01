@@ -52,8 +52,7 @@
       "author": "Liangchen",
       "homepage": "https://github.com/liangchen-h/dsh-lcstation#readme",
       "repository": {
-        "url": "https://github.com/liangchen-h/dsh-lcstation.git",
-        "directory": "plugin"
+        "url": "https://github.com/liangchen-h/dsh-lcstation.git"
       },
       "metadata": {
         "category": "observability",
@@ -77,8 +76,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/liangchen-h/dsh-lcstation.git",
-            "commit": "70d9f26f5ad90f09c6df31b8a5cae3bcf9d35ace",
-            "path": "plugin"
+            "commit": "70d9f26f5ad90f09c6df31b8a5cae3bcf9d35ace"
           },
           "engines": {
             "dsh": "*"
