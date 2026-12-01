@@ -76,7 +76,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/liangchen-h/dsh-lcstation.git",
-            "commit": "70d9f26f5ad90f09c6df31b8a5cae3bcf9d35ace"
+            "commit": "9c40608a59aff6ab5c2e4c790daf36138cd37a8e"
           },
           "engines": {
             "dsh": "*"
